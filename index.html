@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Accounting Solutions</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fa;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 15px;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    width: 85%;
+    max-width: 230px;
+}
+
+/* HERO */
+.hero {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero span {
+    color: #22c55e;
+}
+
+/* JOB BADGE */
+.job-badge {
+    display: inline-block;
+    margin-top: 15px;
+    background: #f59e0b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245,158,11,0.6); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 12px rgba(245,158,11,0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(245,158,11,0); }
+}
+
+/* COURSES */
+.courses {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.course-heading {
+    color: #0f172a;
+    font-size: 22px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.course-heading::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #22c55e;
+    display: block;
+    margin: 8px auto 0;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.course-card {
+    background: #ffffff;
+    padding: 22px 15px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+    position: relative;
+}
+
+.course-card:hover {
+    border-color: #22c55e;
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.course-card h4 {
+    font-size: 14px;
+    margin: 0;
+    color: #1e293b;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #22c55e;
+    color: white;
+    padding: 4px 8px;
+    font-size: 10px;
+    border-radius: 4px;
+}
+
+/* 🔥 PROFESSIONAL HIGHLIGHT STRIP */
+.highlight-strip {
+    margin: 25px 15px;
+    padding: 16px 20px;
+    text-align: center;
+
+    background: linear-gradient(135deg, #065f46, #10b981);
+    color: #ffffff;
+
+    border-radius: 40px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
+
+    animation: glowPulse 2.5s infinite;
+}
+
+@keyframes glowPulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 6px 20px rgba(16,185,129,0.25);
+    }
+    50% {
+        transform: scale(1.02);
+        box-shadow: 0 10px 30px rgba(16,185,129,0.35);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 6px 20px rgba(16,185,129,0.25);
+    }
+}
+
+/* WHO SHOULD JOIN */
+.who-join {
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.who-heading {
+    color: #0f172a;
+    font-size: 22px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.who-heading::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #22c55e;
+    display: block;
+    margin: 8px auto 0;
+}
+
+.who-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.who-card {
+    background: #ffffff;
+    padding: 18px 12px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+    color: #1e293b;
+    transition: 0.3s;
+}
+
+.who-card:hover {
+    border-color: #22c55e;
+    transform: translateY(-4px);
+}
+
+/* FORM */
+.form {
+    padding: 40px 15px;
+    background: #ffffff;
+}
+
+.form h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* FLOAT BUTTON */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 15px;
+    background: #22c55e;
+    color: white;
+    padding: 13px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <img class="logo" src="https://i.postimg.cc/XYQY7gyQ/logo.png">
+</div>
+
+<div class="hero">
+    <h2>BUILD YOUR CAREER IN <span>ACCOUNTS & TAXATION</span></h2>
+    <div class="job-badge">
+        💼 <strong>100% JOB-ORIENTED PRACTICAL COURSE</strong>
+    </div>
+</div>
+
+<div class="courses">
+    <h3 class="course-heading">Our Courses</h3>
+
+    <div class="course-grid">
+        <div class="course-card"><div class="icon">📘</div><h4>BOOK KEEPING & ACCOUNTING IN TALLY PRIME</h4></div>
+        <div class="course-card"><div class="icon">📊</div><h4>BALANCE SHEET FINALISATION WITH TALLY PRIME</h4></div>
+        <div class="course-card"><div class="icon">🧾</div><h4>BALANCE SHEET FINALISATION WITH GST TDS AND INCOME TAX IN TALLY PRIME</h4></div>
+        <div class="course-card"><div class="icon">📑</div><h4>GST REGISTRATION & RETURN FILLING</h4></div>
+        <div class="course-card"><div class="icon">💼</div><h4>INCOME TAX RETURN FILLING</h4></div>
+        <div class="course-card"><div class="badge">BEST VALUE</div><div class="icon">🚀</div><h4>ALL IN ONE MASTER COURSE</h4></div>
+    </div>
+</div>
+
+<!-- 🔥 CLEAN PROFESSIONAL CERTIFICATE SECTION -->
+<div class="highlight-strip">
+    🎓 CERTIFICATE PROVIDED &nbsp;|&nbsp; 💼 PLACEMENT ASSISTANCE AFTER COURSE
+</div>
+
+<div class="who-join">
+    <h3 class="who-heading">Who Should Join?</h3>
+    <div class="who-grid">
+        <div class="who-card">🎓 Students after 12th / Graduation</div>
+        <div class="who-card">📘 B.Com / M.Com / Commerce Students</div>
+        <div class="who-card">💼 Job seekers in Accounting & Taxation</div>
+        <div class="who-card">📈 Working professionals upgrading skills</div>
+        <div class="who-card">🏢 Business owners managing accounts</div>
+    </div>
+</div>
+
+<div class="form">
+<h3>Send Enquiry on WhatsApp</h3>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+<input type="email" id="email" placeholder="Email">
+
+<select id="course" required>
+<option value="">Select Course</option>
+<option>BOOK KEEPING & ACCOUNTING IN TALLY PRIME</option>
+<option>BALANCE SHEET FINALISATION WITH TALLY PRIME</option>
+<option>BALANCE SHEET FINALISATION WITH GST TDS AND INCOME TAX IN TALLY PRIME</option>
+<option>GST REGISTRATION & RETURN FILLING</option>
+<option>INCOME TAX RETURN FILLING</option>
+<option>ALL IN ONE MASTER COURSE</option>
+</select>
+
+<textarea id="message" placeholder="Your Query"></textarea>
+
+<button type="submit">Send on WhatsApp</button>
+</form>
+</div>
+
+<a href="https://wa.me/918830377460" class="whatsapp-btn">💬 Chat</a>
+
+<script>
+function sendToWhatsApp() {
+    var name = document.getElementById("name").value;
+    var mobile = document.getElementById("mobile").value;
+    var email = document.getElementById("email").value;
+    var course = document.getElementById("course").value;
+    var message = document.getElementById("message").value;
+
+    if (mobile.length < 10) {
+        alert("Please enter a valid mobile number");
+        return;
+    }
+
+    if (course === "") {
+        alert("Please select a course");
+        return;
+    }
+
+    var text =
+    "Name: " + name + "\n" +
+    "Mobile: " + mobile + "\n" +
+    "Email: " + email + "\n" +
+    "Course: " + course + "\n" +
+    "Message: " + message;
+
+    var url = "https://wa.me/918830377460?text=" + encodeURIComponent(text);
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
